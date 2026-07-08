@@ -2,8 +2,8 @@ name: Keep Alive Ping
 
 on:
   schedule:
-    - cron: '0 0 * * *'   # 매일 UTC 00:00 (KST 오전 9시)
-  workflow_dispatch:        # 수동 실행 버튼
+    - cron: '15 2 * * *'   # 매일 UTC 02:15 (KST 오전 11:15)
+  workflow_dispatch:
 
 jobs:
   ping:
